@@ -24,15 +24,23 @@
     "@babel/preset-env": "^7.28.6",
     "@babel/register": "^7.28.6",
     "babel-loader": "^8.4.1",
-    "mocha": "^9.0.2",
-    "webpack": "^4.46.0",
-    "webpack-cli": "^3.3.12",
+    "mocha": "^12.0.3",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.1",
     "webpack-notifier": "^1.5.1"
   },
   "dependencies": {
     "browser-cookies": "^1.2.0",
     "jquery": "^3.6.0",
-    "pdfobject": "^2.0.201604172",
-    "uglifyjs-webpack-plugin": "^2.2.0"
+    "pdfobject": "^2.0.201604172"
+  },
+  "overrides": {
+    "mocha": {
+      "glob": "^14.0.6",
+      "minimatch": "^11.0.10"
+    },
+    "node-notifier": {
+      "uuid": "^11.1.1"
+    }
   }
 }
